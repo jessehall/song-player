@@ -11,18 +11,6 @@
           "duration": 246.048
         },
         {
-          "id": "ken-beat-nov-12th",
-          "name": "Ken Beat (Nov 12)",
-          "url": "audio/Band Practice/ken-beat-Nov-12th.mp3",
-          "duration": 18.048
-        },
-        {
-          "id": "sic-wik-full-jam-nov-12th",
-          "name": "Sic Wik (Full Jam) (Nov 12)",
-          "url": "audio/Band Practice/sic-wik-full-jam-Nov-12th.mp3",
-          "duration": 318.048
-        },
-        {
           "id": "fishermans-friend-oct-29th",
           "name": "Fisherman's Friend (Oct 29)",
           "url": "audio/Band Practice/oct-29th-fishermans-friend.mp3",
@@ -173,6 +161,24 @@
       "id": "best-demos",
       "name": "Best Demos",
       "songs": []
+    },
+    {
+      "id": "ideas",
+      "name": "ideas",
+      "songs": [
+        {
+          "id": "sic-wik-full-jam-nov-12th",
+          "name": "Sic Wik (Full Jam) (Nov 12)",
+          "url": "audio/ideas/sic-wik-full-jam-Nov-12th.mp3",
+          "duration": 318.048
+        },
+        {
+          "id": "ken-beat-nov-12th",
+          "name": "Ken Beat (Nov 12)",
+          "url": "audio/ideas/ken-beat-Nov-12th.mp3",
+          "duration": 18.048
+        }
+      ]
     }
   ]
 }
