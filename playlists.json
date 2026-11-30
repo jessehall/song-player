@@ -39,6 +39,24 @@
           "name": "Zeus Has Bolts for You (Oct 29)",
           "url": "audio/Band Practice/oct-29th-Zeus-has-bolts-for-you.mp3",
           "duration": 180.048
+        },
+        {
+          "id": "animal-telepathy-nov-29th-024f1d9c",
+          "name": "Animal Telepathy (Nov 29)",
+          "url": "audio/Band Practice/animal-telepathy-nov-29th.mp3",
+          "duration": 365.496
+        },
+        {
+          "id": "beautiful-chains-nov-29th-86aaf933",
+          "name": "Beautiful Chains (Nov 29)",
+          "url": "audio/Band Practice/beautiful-chains-nov-29th.mp3",
+          "duration": 252.048
+        },
+        {
+          "id": "phasor-breakdown-nov-29th-076766ea",
+          "name": "Phasor Breakdown (Nov 29)",
+          "url": "audio/Band Practice/phasor-breakdown-nov-29th.mp3",
+          "duration": 363.744
         }
       ]
     },
