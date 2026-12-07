@@ -57,6 +57,30 @@
           "name": "Band Practice (Dec 6)",
           "url": "audio/Band Practice/dec-6th.mp3",
           "duration": 2185.464
+        },
+        {
+          "id": "beautiful-chains-dec-6th-a6cae1b3",
+          "name": "Beautiful Chains (Dec 6)",
+          "url": "audio/Band Practice/beautiful chains-dec-6th.mp3",
+          "duration": 248.064
+        },
+        {
+          "id": "juiceman-dec-6th-a9db3ef3",
+          "name": "Juiceman Human Animal (Dec 6)",
+          "url": "audio/Band Practice/juiceman-dec-6th.mp3",
+          "duration": 192.048
+        },
+        {
+          "id": "robot-dec-6th-a11b6556",
+          "name": "Robot Hound (Dec 6)",
+          "url": "audio/Band Practice/robot-dec-6th.mp3",
+          "duration": 322.056
+        },
+        {
+          "id": "zues-dec-6th-4e3774ab",
+          "name": "Zeus Has Bolts for You (Dec 6)",
+          "url": "audio/Band Practice/zues-dec-6th.mp3",
+          "duration": 213.816
         }
       ]
     },
