@@ -12,7 +12,8 @@ known={s['url']:s for p in data['playlists'] for s in p['songs']}
 folders=sorted((root/'audio').iterdir(),key=lambda p:p.name.lower())
 result=[]
 # Retain playlist order, append any newly created folders.
-names=list(old)+[p.name for p in folders if p.is_dir() and not p.name.startswith('.') and p.name not in old]
+names=[name for name in old if name != 'no']
+names.extend(p.name for p in folders if p.is_dir() and not p.name.startswith('.') and p.name != 'no' and p.name not in old)
 for name in names:
  if args.playlist and name != args.playlist:
   if name in old:result.append(old[name])
@@ -21,6 +22,7 @@ for name in names:
  if not folder.is_dir():continue
  pl=old.get(name,{'id':re.sub('[^a-z0-9]+','-',name.lower()).strip('-') or hashlib.sha256(name.encode()).hexdigest()[:12],'name':name,'songs':[]})
  files={p.relative_to(root).as_posix():p for p in sorted(folder.iterdir(),key=lambda p:p.name.lower()) if p.is_file() and p.suffix.lower() in {'.mp3','.m4a','.wav','.aac','.ogg','.flac'}}
+ if not files and not (folder/'.gitkeep').is_file():continue
  songs=[]
  order=[s['url'] for s in pl['songs'] if s['url'] in files]+[url for url in files if not any(s['url']==url for s in pl['songs'])]
  for url in order:

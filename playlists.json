@@ -2,103 +2,49 @@
   "playlists": [
     {
       "id": "demos",
-      "name": "Band Practice",
+      "name": "top 9 album demos",
       "songs": [
-        {
-          "id": "phasor-breakdown-nov-21",
-          "name": "Phasor Breakdown (Nov 21)",
-          "url": "audio/Band Practice/Phasor-Breakdown-nov-21.mp3",
-          "duration": 246.048
-        },
-        {
-          "id": "fishermans-friend-oct-29th",
-          "name": "Fisherman's Friend (Oct 29)",
-          "url": "audio/Band Practice/oct-29th-fishermans-friend.mp3",
-          "duration": 233.016
-        },
         {
           "id": "body-in-cloud-oct-29th",
           "name": "Body in Cloud (Oct 29)",
-          "url": "audio/Band Practice/oct-29th-body-in-cloud.mp3",
+          "url": "audio/top 9 album demos/BODY-IN-CLOUD-oct-29th.mp3",
           "duration": 199.992
-        },
-        {
-          "id": "zeus-has-bolts-for-you-oct-29th",
-          "name": "Zeus Has Bolts for You (Oct 29)",
-          "url": "audio/Band Practice/oct-29th-Zeus-has-bolts-for-you.mp3",
-          "duration": 180.048
         },
         {
           "id": "animal-telepathy-nov-29th-024f1d9c",
           "name": "Animal Telepathy (Nov 29) (mix2)",
-          "url": "audio/Band Practice/animal-telepathy-nov-29th-mix2.mp3",
+          "url": "audio/top 9 album demos/ANIMAL-TELEPATHY-nov-29th-mix2.mp3",
           "duration": 366.048
-        },
-        {
-          "id": "beautiful-chains-nov-29th-86aaf933",
-          "name": "Beautiful Chains (Nov 29) (mix2)",
-          "url": "audio/Band Practice/beautiful-chains-nov-29th-mix2.mp3",
-          "duration": 248.808
         },
         {
           "id": "phasor-breakdown-nov-29th-076766ea",
           "name": "Phasor Breakdown (Nov 29) (mix2)",
-          "url": "audio/Band Practice/phasor-breakdown-nov-29th-mix2.mp3",
+          "url": "audio/top 9 album demos/PHASOR-BREAKDOWN-nov-29th-mix2.mp3",
           "duration": 363.048
         },
         {
           "id": "dec5th-zeus-a8699071",
           "name": "Zeus Has Bolts for You (Dec 5)",
-          "url": "audio/Band Practice/dec5th-zeus.mp3",
+          "url": "audio/top 9 album demos/ZEUS-HAS-BOLTS_FOR-YOU-dec5th.mp3",
           "duration": 227.352
-        },
-        {
-          "id": "dec-6th-8692c182",
-          "name": "Band Practice (Dec 6)",
-          "url": "audio/Band Practice/dec-6th.mp3",
-          "duration": 2185.464
         },
         {
           "id": "beautiful-chains-dec-6th-a6cae1b3",
           "name": "Beautiful Chains (Dec 6)",
-          "url": "audio/Band Practice/beautiful chains-dec-6th.mp3",
+          "url": "audio/top 9 album demos/BEAUTIFUL-CHAINS-dec-6th.mp3",
           "duration": 248.064
         },
         {
           "id": "juiceman-dec-6th-a9db3ef3",
           "name": "Juiceman Human Animal (Dec 6)",
-          "url": "audio/Band Practice/juiceman-dec-6th.mp3",
+          "url": "audio/top 9 album demos/JUICEMAN-HUMAN-ANIMAL-dec-6th.mp3",
           "duration": 192.048
         },
         {
           "id": "robot-dec-6th-a11b6556",
           "name": "Robot Hound (Dec 6)",
-          "url": "audio/Band Practice/robot-dec-6th.mp3",
+          "url": "audio/top 9 album demos/ROBOT-HOUND-dec-6th.mp3",
           "duration": 322.056
-        },
-        {
-          "id": "zues-dec-6th-4e3774ab",
-          "name": "Zeus Has Bolts for You (Dec 6)",
-          "url": "audio/Band Practice/zues-dec-6th.mp3",
-          "duration": 213.816
-        }
-      ]
-    },
-    {
-      "id": "jesse-gtr-vox-demos",
-      "name": "Jesse gtr vox demos",
-      "songs": [
-        {
-          "id": "juiceman-gtr-vox",
-          "name": "Juiceman Human Animal",
-          "url": "audio/Jesse gtr vox demos/juiceman.mp3",
-          "duration": 226.056
-        },
-        {
-          "id": "beautiful-chains-gtr-vox",
-          "name": "Beautiful Chains",
-          "url": "audio/Jesse gtr vox demos/beauitiful-chains.mp3",
-          "duration": 300.048
         }
       ]
     },
@@ -194,11 +140,6 @@
       ]
     },
     {
-      "id": "best-demos",
-      "name": "Best Demos",
-      "songs": []
-    },
-    {
       "id": "ideas",
       "name": "ideas",
       "songs": [
@@ -219,6 +160,12 @@
           "name": "Dah Dah Nah",
           "url": "audio/ideas/dah-dah-nah.mp3",
           "duration": 172.056
+        },
+        {
+          "id": "sic-wik-nov-12th-9f1cd1ba",
+          "name": "sic wik Nov 12th",
+          "url": "audio/ideas/sic-wik-Nov-12th.mp3",
+          "duration": 194.064
         }
       ]
     }
