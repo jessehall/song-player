@@ -45,6 +45,18 @@
           "name": "Robot Hound (Dec 6)",
           "url": "audio/top 9 album demos/ROBOT-HOUND-dec-6th.mp3",
           "duration": 322.056
+        },
+        {
+          "id": "fishermans-friend-12-13-26-24182949",
+          "name": "Fisherman's Friend (Dec 13)",
+          "url": "audio/top 9 album demos/Fishermans-friend-12-13-26.mp3",
+          "duration": 200.424
+        },
+        {
+          "id": "surfer-parking-only12-13-26-5a666d32",
+          "name": "Surfer Parking Only (Dec 13)",
+          "url": "audio/top 9 album demos/Surfer-Parking-only12-13-26.mp3",
+          "duration": 308.064
         }
       ]
     },
@@ -166,6 +178,12 @@
           "name": "sic wik Nov 12th",
           "url": "audio/ideas/sic-wik-Nov-12th.mp3",
           "duration": 194.064
+        },
+        {
+          "id": "12-12-26-ken-beat-7c078151",
+          "name": "Ken Beat (Dec 12)",
+          "url": "audio/ideas/12-12-26-ken-beat.mp3",
+          "duration": 48.048
         }
       ]
     }
