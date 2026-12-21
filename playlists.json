@@ -5,6 +5,36 @@
       "name": "top 9 album demos",
       "songs": [
         {
+          "id": "dec20th-robot-hound-a45b4a85",
+          "name": "Robot Hound (Dec 20)",
+          "url": "audio/top 9 album demos/dec20th-robot hound.mp3",
+          "duration": 377.16
+        },
+        {
+          "id": "dec20th-beautiful-chains-48907d45",
+          "name": "Beautiful Chains (Dec 20)",
+          "url": "audio/top 9 album demos/dec20th-beautiful-chains.mp3",
+          "duration": 246.24
+        },
+        {
+          "id": "dec20th-phasor-breakdown-f583a1d6",
+          "name": "Phasor Breakdown (Dec 20)",
+          "url": "audio/top 9 album demos/dec20th-phasor-breakdown.mp3",
+          "duration": 355.464
+        },
+        {
+          "id": "dec20th-animal-telepathy-802255c6",
+          "name": "Animal Telepathy (Dec 20)",
+          "url": "audio/top 9 album demos/dec20th-animal-telepathy.mp3",
+          "duration": 356.064
+        },
+        {
+          "id": "dec20th-free-jazz-zeus-a25f2076",
+          "name": "Free Jazz + Zeus (Dec 20)",
+          "url": "audio/top 9 album demos/dec20th-free-jazz+zeus.mp3",
+          "duration": 319.464
+        },
+        {
           "id": "body-in-cloud-oct-29th",
           "name": "Body in Cloud (Dec 12)",
           "url": "audio/top 9 album demos/body-in-cloud-12-12-26.mp3",
@@ -21,12 +51,6 @@
           "name": "Phasor Breakdown (Nov 29) (mix2)",
           "url": "audio/top 9 album demos/PHASOR-BREAKDOWN-nov-29th-mix2.mp3",
           "duration": 363.048
-        },
-        {
-          "id": "dec5th-zeus-a8699071",
-          "name": "Zeus Has Bolts for You (Dec 5)",
-          "url": "audio/top 9 album demos/ZEUS-HAS-BOLTS_FOR-YOU-dec5th.mp3",
-          "duration": 227.352
         },
         {
           "id": "beautiful-chains-dec-6th-a6cae1b3",
