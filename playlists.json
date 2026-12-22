@@ -5,46 +5,46 @@
       "name": "top 9 album demos",
       "songs": [
         {
+          "id": "dec20th-animal-telepathy-mix2-f8127f4d",
+          "name": "Animal Telepathy (Dec 20) (mix2)",
+          "url": "audio/top 9 album demos/dec20th-animal-telepathy-MIX2.mp3",
+          "duration": 354.408
+        },
+        {
           "id": "dec20th-robot-hound-a45b4a85",
           "name": "Robot Hound (Dec 20)",
-          "url": "audio/top 9 album demos/dec20th-robot hound.mp3",
-          "duration": 377.16
+          "url": "audio/top 9 album demos/dec20th-robot hound-v2.mp3",
+          "duration": 380.064
         },
         {
           "id": "dec20th-beautiful-chains-48907d45",
           "name": "Beautiful Chains (Dec 20)",
-          "url": "audio/top 9 album demos/dec20th-beautiful-chains.mp3",
-          "duration": 246.24
+          "url": "audio/top 9 album demos/dec20th-beautiful-chains-v2.mp3",
+          "duration": 244.056
         },
         {
           "id": "dec20th-phasor-breakdown-f583a1d6",
           "name": "Phasor Breakdown (Dec 20)",
-          "url": "audio/top 9 album demos/dec20th-phasor-breakdown.mp3",
-          "duration": 355.464
+          "url": "audio/top 9 album demos/dec20th-phasor-breakdown-v2.mp3",
+          "duration": 356.064
         },
         {
           "id": "dec20th-animal-telepathy-802255c6",
           "name": "Animal Telepathy (Dec 20)",
-          "url": "audio/top 9 album demos/dec20th-animal-telepathy.mp3",
-          "duration": 356.064
+          "url": "audio/top 9 album demos/dec20th-animal-telepathy-v2.mp3",
+          "duration": 358.056
         },
         {
           "id": "dec20th-free-jazz-zeus-a25f2076",
           "name": "Free Jazz + Zeus (Dec 20)",
-          "url": "audio/top 9 album demos/dec20th-free-jazz+zeus.mp3",
-          "duration": 319.464
+          "url": "audio/top 9 album demos/dec20th-free-jazz+zeus-v2.mp3",
+          "duration": 322.056
         },
         {
           "id": "body-in-cloud-oct-29th",
           "name": "Body in Cloud (Dec 12)",
           "url": "audio/top 9 album demos/body-in-cloud-12-12-26.mp3",
           "duration": 182.064
-        },
-        {
-          "id": "animal-telepathy-nov-29th-024f1d9c",
-          "name": "Animal Telepathy (Nov 29) (mix2)",
-          "url": "audio/top 9 album demos/ANIMAL-TELEPATHY-nov-29th-mix2.mp3",
-          "duration": 366.048
         },
         {
           "id": "phasor-breakdown-nov-29th-076766ea",
@@ -179,6 +179,12 @@
       "id": "ideas",
       "name": "ideas",
       "songs": [
+        {
+          "id": "idea-for-zeus-loop-d4bd47e2",
+          "name": "Idea for Zeus (Loop)",
+          "url": "audio/ideas/idea-for-zeus-LOOP.mp3",
+          "duration": 23.064
+        },
         {
           "id": "sic-wik-full-jam-nov-12th",
           "name": "Sic Wik (Full Jam) (Nov 12)",
