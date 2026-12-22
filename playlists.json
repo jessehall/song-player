@@ -5,38 +5,32 @@
       "name": "top 9 album demos",
       "songs": [
         {
-          "id": "dec20th-animal-telepathy-mix2-f8127f4d",
-          "name": "Animal Telepathy (Dec 20) (mix2)",
-          "url": "audio/top 9 album demos/dec20th-animal-telepathy-MIX2.mp3",
-          "duration": 354.408
-        },
-        {
           "id": "dec20th-robot-hound-a45b4a85",
-          "name": "Robot Hound (Dec 20)",
+          "name": "Robot Hound (Dec 20) V2",
           "url": "audio/top 9 album demos/dec20th-robot hound-v2.mp3",
           "duration": 380.064
         },
         {
           "id": "dec20th-beautiful-chains-48907d45",
-          "name": "Beautiful Chains (Dec 20)",
+          "name": "Beautiful Chains (Dec 20) V2",
           "url": "audio/top 9 album demos/dec20th-beautiful-chains-v2.mp3",
           "duration": 244.056
         },
         {
           "id": "dec20th-phasor-breakdown-f583a1d6",
-          "name": "Phasor Breakdown (Dec 20)",
+          "name": "Phasor Breakdown (Dec 20) V2",
           "url": "audio/top 9 album demos/dec20th-phasor-breakdown-v2.mp3",
           "duration": 356.064
         },
         {
           "id": "dec20th-animal-telepathy-802255c6",
-          "name": "Animal Telepathy (Dec 20)",
+          "name": "Animal Telepathy (Dec 20) V2",
           "url": "audio/top 9 album demos/dec20th-animal-telepathy-v2.mp3",
           "duration": 358.056
         },
         {
           "id": "dec20th-free-jazz-zeus-a25f2076",
-          "name": "Free Jazz + Zeus (Dec 20)",
+          "name": "Free Jazz + Zeus (Dec 20) V2",
           "url": "audio/top 9 album demos/dec20th-free-jazz+zeus-v2.mp3",
           "duration": 322.056
         },
@@ -47,28 +41,10 @@
           "duration": 182.064
         },
         {
-          "id": "phasor-breakdown-nov-29th-076766ea",
-          "name": "Phasor Breakdown (Nov 29) (mix2)",
-          "url": "audio/top 9 album demos/PHASOR-BREAKDOWN-nov-29th-mix2.mp3",
-          "duration": 363.048
-        },
-        {
-          "id": "beautiful-chains-dec-6th-a6cae1b3",
-          "name": "Beautiful Chains (Dec 6)",
-          "url": "audio/top 9 album demos/BEAUTIFUL-CHAINS-dec-6th.mp3",
-          "duration": 248.064
-        },
-        {
           "id": "juiceman-dec-6th-a9db3ef3",
           "name": "Juiceman Human Animal (Dec 6)",
           "url": "audio/top 9 album demos/JUICEMAN-HUMAN-ANIMAL-dec-6th.mp3",
           "duration": 192.048
-        },
-        {
-          "id": "robot-dec-6th-a11b6556",
-          "name": "Robot Hound (Dec 6)",
-          "url": "audio/top 9 album demos/ROBOT-HOUND-dec-6th.mp3",
-          "duration": 322.056
         },
         {
           "id": "fishermans-friend-12-13-26-24182949",
