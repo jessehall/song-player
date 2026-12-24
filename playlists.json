@@ -5,6 +5,12 @@
       "name": "top 9 album demos",
       "songs": [
         {
+          "id": "dec-23rd-ideas-nu-zeus-98bc6105",
+          "name": "NU Zeus Ideas (Dec 23)",
+          "url": "audio/top 9 album demos/dec-23rd-ideas-NU-zeus.mp3",
+          "duration": 110.184
+        },
+        {
           "id": "dec20th-robot-hound-a45b4a85",
           "name": "Robot Hound (Dec 20) V2",
           "url": "audio/top 9 album demos/dec20th-robot hound-v2.mp3",
