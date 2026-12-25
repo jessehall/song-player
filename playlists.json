@@ -5,12 +5,6 @@
       "name": "top 9 album demos",
       "songs": [
         {
-          "id": "dec-23rd-ideas-nu-zeus-98bc6105",
-          "name": "NU Zeus Ideas (Dec 23)",
-          "url": "audio/top 9 album demos/dec-23rd-ideas-NU-zeus.mp3",
-          "duration": 110.184
-        },
-        {
           "id": "dec20th-robot-hound-a45b4a85",
           "name": "Robot Hound (Dec 20) V2",
           "url": "audio/top 9 album demos/dec20th-robot hound-v2.mp3",
@@ -161,6 +155,18 @@
       "id": "ideas",
       "name": "ideas",
       "songs": [
+        {
+          "id": "dec-25th-idea-nu-zeus-ec19b763",
+          "name": "NU Zeus Ideas (Dec 25)",
+          "url": "audio/ideas/dec-25th-idea-NU-zeus.mp3",
+          "duration": 63.552
+        },
+        {
+          "id": "dec-23rd-ideas-nu-zeus-98bc6105",
+          "name": "NU Zeus Ideas (Dec 23)",
+          "url": "audio/ideas/dec-23rd-ideas-NU-zeus.mp3",
+          "duration": 110.184
+        },
         {
           "id": "idea-for-zeus-loop-d4bd47e2",
           "name": "Idea for Zeus (Loop)",
